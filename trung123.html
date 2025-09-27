@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From đăng ký</title>
+    <style>
+table, th, td {
+  border: 1px solid black; 
+   
+        }
+    body {
+      font-family: Arial, sans-serif;
+    }
+    table {
+      width: 500px;
+      margin: 20px auto;
+    }
+    th {
+      text-align: center;
+      font-size: 20px;
+      padding: 10px;
+    }
+    td {
+      border: 1px double black;
+      padding: 8px;
+    }
+    input[type="text"], input[type="password"],  select {
+      width: 40%;
+      padding: 5px;
+    }
+    input textarea,select {
+         width: 60%;
+      padding: 5px;
+    }
+    .buttons {
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+      <form>
+    <table>
+      <tr>
+        <th colspan="2">ĐĂNG KÝ</th>
+      </tr>
+      <tr>
+        <td>Họ tên</td>
+        <td><input type="text" placeholder="Nhập họ tên"></td>
+      </tr>
+      <tr>
+        <td>Username</td>
+        <td><input type="text" placeholder="Nhập tên đăng nhập"></td>
+      </tr>
+      <tr>
+        <td>Mật khẩu</td>
+        <td><input type="password" placeholder="Mật khẩu"></td>
+      </tr>
+      <tr>
+        <td>Nhập lại Mật khẩu</td>
+        <td><input type="password" placeholder="Nhập lại Mật khẩu"></td>
+      </tr>
+      <tr>
+        <td>Giới tính</td>
+        <td>
+          <input type="radio" name="gender" checked> Nam
+          <input type="radio" name="gender"> Nữ
+          <input type="radio" name="gender"> Khác
+        </td>
+      </tr>
+      <tr>
+        <td>Ngày sinh</td>
+        <td>
+          <select name="ngay" style="width: 45px;;">
+            <option>01</option>
+            <option>02</option>
+            <option>03</option>
+          </select>
+          <select name="thang" style="width: 45px;;">
+            <option>01</option>
+            <option>02</option>
+            <option>03</option>
+          </select>
+          <select name="Nam" style="width: 60px;;">
+            <option>2001</option>
+            <option>2002</option>
+            <option>2003</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td>Địa chỉ</td>
+        <td><textarea rows="4"></textarea></td>
+      </tr>
+      <tr>
+        <td>Avatar</td>
+        <td><input type="file"></td>
+      </tr>
+      <tr>
+        <td>Sở thích</td>
+        <td>
+          <input type="checkbox"> Xem phim
+          <input type="checkbox"> Thể thao
+          <input type="checkbox"> Trò chơi
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2" class="buttons">
+          <input type="reset" value="Reset">
+          <input type="submit" value="Ok">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
+</body>
+</html>
